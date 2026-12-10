@@ -4,8 +4,8 @@ github.com/Songmu/gocredits v1.1.0 h1:DdXPcL9nmZ54QPPpzg5qfmRy5nsuDwZshy4HFOaJYT
 github.com/Songmu/gocredits v1.1.0/go.mod h1:1TicQbxTFM5JOEPcgH88TlrO7nZU8p/giC7FWDsirHU=
 github.com/csmith/envflag/v2 v2.0.0 h1:jho28W/psEqJ02EdbUHmkmFpbc5HFhog6NzHRbgtIFg=
 github.com/csmith/envflag/v2 v2.0.0/go.mod h1:GNzzXvZ2bC3z6tdoO45mTrs7l4Uht2WfBKaF1KQu0Pk=
-github.com/csmith/middleware v1.4.0 h1:s/aB2GrMYnYQunzSn3C+oQZ14V1ougpvrFKqNbODINU=
-github.com/csmith/middleware v1.4.0/go.mod h1:tF3A/9VNRVvLkNC8ZmRobNVsSX01wWrOK0f6nImMPLE=
+github.com/csmith/middleware v1.5.0 h1:rZcx8UWjIr8dBAS1G4YZOPPkyeORnxNGrTEuII6uAXk=
+github.com/csmith/middleware v1.5.0/go.mod h1:tF3A/9VNRVvLkNC8ZmRobNVsSX01wWrOK0f6nImMPLE=
 github.com/csmith/slogflags v1.2.0 h1:NhDhmnZGI2qab9acWsXvaRin/YsQJB+JtyANKvIxEzw=
 github.com/csmith/slogflags v1.2.0/go.mod h1:bauVbR8CshU26FTB8K7XYqnkIV6iUKOxkNP76IdZkqk=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
