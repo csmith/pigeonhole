@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 - 2026-12-11
+
+- Update to Go 1.27.5 (GO-2026-7051, CVE-2026-97044)
+- Dependency updates
+
 ## 1.1.0 - 2026-11-12
 
 - Add HTTP timeouts
@@ -7,8 +12,6 @@
 - Update to Go 1.27.4
 
 ## 1.0.1 - 2026-10-24
-
-### Fixed
 
 - Fix memory limit bypass when parsing multipart form submissions
   (CVE-2026-94440), and other Go standard library vulnerabilities, by
