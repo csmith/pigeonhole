@@ -3,7 +3,7 @@ module chameth.com/pigeonhole
 go 1.27.4
 
 require (
-	chameth.com/x v0.0.7
+	chameth.com/x v0.0.8
 	github.com/csmith/envflag/v2 v2.0.0
 	github.com/csmith/middleware v1.5.0
 	github.com/csmith/slogflags v1.2.0
